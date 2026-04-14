@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Third Home Coffee – Damak | Full Menu | Your cozy escape at Damak Mall</title>
+    <!-- Google Fonts & simple CSS reset -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   <link rel="icon" type="image/png" href="https://i.ibb.co/WW5FVNLx/Gemini-Generated-Image-caw6ykcaw6ykcaw6.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fefaf5;
+            color: #2e241f;
+            line-height: 1.4;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .navbar {
+            background: #fffaf5;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(2px);
+            background: rgba(255, 250, 245, 0.96);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-img {
+            height: 55px;
+            width: auto;
+            border-radius: 14px;
+            object-fit: contain;
+            background: #fef3ea;
+            padding: 4px;
+            transition: transform 0.2s ease;
+        }
+        .logo-img:hover {
+            transform: scale(1.02);
+        }
+        .logo-text h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            background: linear-gradient(135deg, #3b2a24, #a0522d);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+        }
+        .logo-text p {
+            font-size: 0.7rem;
+            color: #b45f3b;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #4a3729;
+            transition: 0.2s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            color: #c25d3a;
+        }
+
+        .btn-outline {
+            border: 1.5px solid #c25d3a;
+            padding: 8px 20px;
+            border-radius: 40px;
+            background: transparent;
+            transition: 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: #c25d3a;
+            color: white !important;
+            border-color: #c25d3a;
+        }
+
+        .hero {
+            background: linear-gradient(105deg, #f7ede4 0%, #fcf3ea 100%);
+            padding: 3.5rem 0 4rem;
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 2rem;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-badge {
+            background: #e7d9cf;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #9b4b2c;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-content h1 {
+            font-size: 3.3rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            color: #2c1e17;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #5a3f30;
+            max-width: 500px;
+            margin-bottom: 1.8rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .stat span {
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: #b75834;
+        }
+
+        .btn-primary {
+            background: #b75732;
+            border: none;
+            padding: 12px 32px;
+            border-radius: 40px;
+            font-weight: 600;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-block;
+            text-decoration: none;
+            box-shadow: 0 6px 14px rgba(183, 87, 50, 0.2);
+        }
+
+        .btn-primary:hover {
+            background: #9b4525;
+            transform: translateY(-2px);
+        }
+
+        .hero-img {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-img img {
+            max-width: 100%;
+            border-radius: 42px;
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+            object-fit: cover;
+        }
+
+        .info-highlight {
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+            margin-top: -2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .info-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding: 1.8rem 2rem;
+        }
+
+        .info-card {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 0.8rem 1rem;
+            transition: all 0.2s;
+        }
+
+        .info-card i {
+            font-size: 2.2rem;
+            color: #c27048;
+        }
+
+        .info-text h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .info-text p, .info-text a {
+            color: #5f4a3a;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .info-text a:hover {
+            color: #b75732;
+            text-decoration: underline;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 3rem 0 1rem;
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #2b241f;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #8b694f;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .menu-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            width: 280px;
+            box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 28px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .menu-img {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .menu-info {
+            padding: 1.2rem;
+        }
+
+        .menu-info h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .menu-info p {
+            font-size: 0.85rem;
+            color: #7c5f4a;
+            margin-bottom: 0.6rem;
+        }
+
+        .price {
+            font-weight: 700;
+            color: #b75732;
+            font-size: 1.1rem;
+        }
+
+        .about-section {
+            background: #faf1e9;
+            padding: 3rem 0;
+            margin: 2rem 0 0;
+            border-radius: 48px 48px 0 0;
+        }
+
+        .about-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .about-text {
+            flex: 1.2;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #4e3a2c;
+        }
+
+        .about-img {
+            flex: 1;
+            background: #d9c2b0;
+            border-radius: 36px;
+            overflow: hidden;
+            min-height: 280px;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 12px 20px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            background: #2e241f;
+            color: #e9dbd0;
+            padding: 2rem 0 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .footer-logo h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: #e9cfbc;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #f5bc9a;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #aa8a72;
+            border-top: 1px solid #4d3527;
+            padding-top: 1.2rem;
+        }
+
+        @media (max-width: 760px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            .logo {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .hero-grid {
+                flex-direction: column;
+            }
+            .info-grid {
+                flex-direction: column;
+            }
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        .map-placeholder {
+            background: #e6d5c8;
+            border-radius: 24px;
+            padding: 0.8rem 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            margin-top: 0.6rem;
+        }
+        .call-btn-mobile {
+            background: #c25d3a;
+            padding: 8px 18px;
+            border-radius: 40px;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .call-btn-mobile:hover {
+            background: #9b4525;
+            transform: translateY(-1px);
+        }
+        .menu-category-badge {
+            display: inline-block;
+            background: #f0e2d8;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #a5512e;
+            margin-bottom: 8px;
+        }
+        .full-menu-note {
+            background: #faf0e8;
+            border-radius: 60px;
+            text-align: center;
+            max-width: 400px;
+            margin: 1rem auto 0;
+            padding: 0.5rem 1rem;
+            font-size: 0.85rem;
+            color: #a55833;
+        }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-container">
+        <div class="logo">
+            <img class="logo-img" src="https://scontent.fbwa3-1.fna.fbcdn.net/v/t39.30808-6/346811688_899268101370428_2582037560977051115_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=0_fzgXgYZJ0Q7kNvwHhjU6a&_nc_oc=Adoen71knmK0tUgiOO6H6wAcI07pHLuGjJgiwJCXSSKU2CTZwdnUjhlTdayObieKBqk&_nc_zt=23&_nc_ht=scontent.fbwa3-1.fna&_nc_gid=QfV7uABXqHnmLgmkEyQBYw&_nc_ss=7a3a8&oh=00_Af3f-r4_iOYy5zta80NM6pfNtIdvr5n9AUC0kujs2p_QGg&oe=69E2FCD8" alt="Third Home Coffee Logo">
+            <div class="logo-text">
+                <h1>Third Home Coffee</h1>
+                <p>☕ Damak · your third place</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#full-menu">Full Menu</a>
+            <a href="#story">Story</a>
+            <a href="#contact">Visit us</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-mug-hot"></i> Damak's new cozy hub</div>
+                <h1>Your third home <br>in the heart of Damak</h1>
+                <p>Where coffee meets community. Specialty brews, handcrafted desserts, and a warm atmosphere at Damak Mall.</p>
+                <div class="hero-stats">
+                    <div class="stat"><span><i class="fas fa-location-dot"></i> </span><span>📍 Damak Mall</span></div>
+                    <div class="stat"><span><i class="fas fa-clock"></i> </span><span>7:30 AM – 9 PM</span></div>
+                </div>
+                <div style="margin-top: 1.8rem;">
+                    <a href="#contact" class="btn-primary"> <i class="fas fa-phone-alt"></i> Call & Directions</a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Third Home Coffee atmosphere" style="width:100%; border-radius: 42px;">
+            </div>
+        </div>
+    </section>
+
+    <div class="container info-highlight">
+        <div class="info-grid">
+            <div class="info-card">
+                <i class="fas fa-store"></i>
+                <div class="info-text">
+                    <h3>Located in</h3>
+                    <p>🏬 Damak Mall, Baldangi Rd, Damak 57217</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-phone-alt"></i>
+                <div class="info-text">
+                    <h3>Call us anytime</h3>
+                    <p><a href="tel:9807946310">📞 980-7946310</a></p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <div class="info-text">
+                    <h3>Exact Address</h3>
+                    <p>Baldangi Rd, Damak 57217 (inside Damak Mall)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FULL MENU SECTION ==================== -->
+    <div class="container" id="full-menu">
+        <h2 class="section-title">☕ Our Complete Menu 🧇</h2>
+        <p class="section-sub">Every sip, every bite — crafted for your happiness</p>
+        
+        <!-- HOT DRINKS section -->
+        <div style="margin-bottom: 1rem;">
+            <h3 style="font-size: 1.6rem; font-weight: 700; text-align: center; color:#a0522d;"><i class="fas fa-mug-hot"></i> Hot Drinks</h3>
+            <p class="section-sub" style="margin-bottom: 1rem;">Handcrafted espressos, steamers & local favorites</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/2253643/pexels-photo-2253643.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🔥 SIGNATURE HOT</div>
+                    <h4>Caramel Macchiato</h4>
+                    <p>Vanilla, fresh espresso, caramel drizzle & steamed milk.</p>
+                    <span class="price">NPR 280</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/2668516/pexels-photo-2668516.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🔥 MEAN COFFEE</div>
+                    <h4>Mean Coffee</h4>
+                    <p>Bold, intense & rich — the kick you need.</p>
+                    <span class="price">NPR 290</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">☕ CHOCOLATE</div>
+                    <h4>Hazelnut Mocha</h4>
+                    <p>Rich chocolate, hazelnut syrup & whipped cream.</p>
+                    <span class="price">NPR 310</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🧊 ICED</div>
+                    <h4>Iced Americano</h4>
+                    <p>Bright, bold & refreshing — perfect afternoon cooler.</p>
+                    <span class="price">NPR 210</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/4109681/pexels-photo-4109681.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🍃 NEPALI</div>
+                    <h4>Nepali Masala Chai</h4>
+                    <p>Spiced perfection with ginger & cardamom.</p>
+                    <span class="price">NPR 150</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/414630/pexels-photo-414630.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🥛 CREAMY</div>
+                    <h4>Classic Latte</h4>
+                    <p>Smooth espresso & velvety steamed milk.</p>
+                    <span class="price">NPR 260</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SWEETS & DESSERTS -->
+        <div style="margin: 2rem 0 1rem;">
+            <h3 style="font-size: 1.6rem; font-weight: 700; text-align: center; color:#a0522d;"><i class="fas fa-ice-cream"></i> Sweets & Desserts</h3>
+            <p class="section-sub" style="margin-bottom: 1rem;">Belgian waffles, creamy ice creams & chocolate bliss</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/64707/waffle-ice-cream-dessert-scoop-64707.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🧇 BELGIAN</div>
+                    <h4>Belgium Waffle</h4>
+                    <p>Make your day sweet — crispy golden waffle served with love.</p>
+                    <span class="price">NPR 250</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/461431/pexels-photo-461431.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🍦 ICE CREAM</div>
+                    <h4>Chocolate Ice Cream</h4>
+                    <p>Creamy, rich chocolate scoop — ultimate comfort dessert.</p>
+                    <span class="price">NPR 240</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🍫 BLONDIE</div>
+                    <h4>Blondie Chocolate</h4>
+                    <p>Decadent blondie with chocolate chunks & ice cream.</p>
+                    <span class="price">NPR 280</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SANDWICHES section -->
+        <div style="margin: 2rem 0 1rem;">
+            <h3 style="font-size: 1.6rem; font-weight: 700; text-align: center; color:#a0522d;"><i class="fas fa-bread-slice"></i> Sandwiches & Savory Bites</h3>
+            <p class="section-sub" style="margin-bottom: 1rem;">Freshly made, perfect for any time of day</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/1600711/pexels-photo-1600711.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🥪 SAVORY</div>
+                    <h4>Chicken Sandwich</h4>
+                    <p>Grilled chicken, fresh veggies, and creamy sauce.</p>
+                    <span class="price">NPR 230</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/13162961/pexels-photo-13162961.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🧀 CLASSIC</div>
+                    <h4>Cheese Sandwich</h4>
+                    <p>Melted cheese, toasted bread — simple & delicious.</p>
+                    <span class="price">NPR 250</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🧀 GRILLED</div>
+                    <h4>Grilled Cheese Sandwich</h4>
+                    <p>Golden brown, extra cheese pull & buttery crisp.</p>
+                    <span class="price">NPR 250</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="menu-img" style="background-image: url('https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg?auto=compress&cs=tinysrgb&w=400');"></div>
+                <div class="menu-info">
+                    <div class="menu-category-badge">🥪 CLUB</div>
+                    <h4>Veg Club Sandwich</h4>
+                    <p>Layered with fresh veggies, cheese & herbs.</p>
+                    <span class="price">NPR 220</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="full-menu-note">
+            <i class="fas fa-check-circle"></i> All items from our menu board — Belgium Waffle · Chocolate Ice Cream · Blondie Chocolate · Chicken Sandwich · Cheese Sandwich · Caramel Macchiato & more!
+        </div>
+    </div>
+
+    <!-- about section -->
+    <section id="story" class="about-section">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2>More than coffee — a third home 🏡</h2>
+                <p>At Third Home Coffee - Damak, we believe in the power of genuine connections. Nestled inside the bustling Damak Mall, we offer a peaceful escape where friends meet, ideas flourish, and every cup tells a story.</p>
+                <p>Our beans are ethically sourced, roasted locally, and brewed with passion. From early morning espresso to evening chai sessions, we’re your home away from home. Visit us at Baldangi Road, Damak 57217.</p>
+                <div class="map-placeholder">
+                    <i class="fas fa-location-dot"></i> <strong>📍 Damak Mall, Baldangi Rd</strong> <span style="margin-left: 6px;">— just next to the main entrance</span>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                    <a href="tel:9807946310" class="call-btn-mobile"><i class="fas fa-phone"></i> Call 980-7946310</a>
+                </div>
+            </div>
+            <div class="about-img" style="background-image: url('https://images.pexels.com/photos/4022935/pexels-photo-4022935.jpeg?auto=compress&cs=tinysrgb&w=600'); background-size: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- contact & location -->
+    <div class="container" id="contact" style="margin: 3rem auto;">
+        <div style="background: white; border-radius: 48px; box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08); padding: 2rem 1.8rem;">
+            <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; justify-content: space-between;">
+                <div style="flex: 1.5;">
+                    <h3 style="font-size: 1.8rem; font-weight: 700;"><i class="fas fa-map-pin"></i> Find your Third Home</h3>
+                    <p style="margin: 0.5rem 0 1rem; color: #4f3a2c;"><strong>📍 Located in: Damak Mall</strong><br>Baldangi Rd, Damak 57217 (Ground floor, near food court)</p>
+                    <div style="margin: 1rem 0;">
+                        <i class="fas fa-phone-alt" style="color:#b75732"></i> <strong>Phone:</strong> <a href="tel:9807946310" style="color:#b75732; text-decoration: none;">980-7946310</a><br>
+                        <i class="fas fa-clock" style="color:#b75732; margin-top: 6px; display: inline-block;"></i> <strong>Hours:</strong> 7:30 AM – 9:00 PM (Everyday)
+                    </div>
+                    <div style="background: #fdf5ef; border-radius: 28px; padding: 1rem; margin-top: 1rem;">
+                        <i class="fas fa-directions"></i> <strong>How to reach:</strong> Damak Mall is located on Baldangi Rd, easily accessible from Damak city center. Ample parking available at the mall.
+                    </div>
+                </div>
+                <div style="flex: 1; background: #f2e5db; border-radius: 32px; padding: 1rem; text-align: center;">
+                    <i class="fas fa-map-marked-alt" style="font-size: 2.5rem; color:#b75732; margin-bottom: 0.5rem; display: inline-block;"></i>
+                    <p style="font-weight: 500;">📍 Interactive map reference</p>
+                    <div style="background: #e9d9ce; border-radius: 24px; padding: 12px; font-size: 0.9rem;">
+                        📍 Baldangi Rd, Damak 57217, Nepal<br>
+                        <span style="font-size:0.8rem;">(Inside Damak Mall, ground level)</span>
+                    </div>
+                    <a href="https://maps.google.com/?q=Damak+Mall+Baldangi+Rd+Damak+57217" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 1rem; background: #b75732; color: white; padding: 8px 20px; border-radius: 40px; text-decoration: none; font-weight: 500;"><i class="fab fa-google-maps"></i> Open in Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 1rem 0 1rem;">
+        <div class="container">
+            <p style="font-style: italic; font-size: 1rem; color: #936e53;">“The aroma of freshly ground coffee & the warmth of community — welcome to your third home.”</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <div class="footer-logo">
+            <h3>Third Home Coffee</h3>
+            <p style="font-size: 0.8rem;">Damak's cozy corner</p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#full-menu">Full Menu</a>
+            <a href="#story">Our story</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <p><i class="fas fa-phone"></i> <a href="tel:9807946310" style="color:#e9cfbc; text-decoration: none;">980-7946310</a><br>
+            <i class="fas fa-location-dot"></i> Damak Mall, Baldangi Rd</p>
+        </div>
+    </div>
+    <div class="container copyright">
+        <p>© 2025 Third Home Coffee – Damak. Full menu: Belgium Waffle (Rs.250), Chocolate Ice Cream (Rs.240), Blondie Chocolate (Rs.280), Chicken Sandwich (Rs.230), Cheese Sandwich (Rs.250), Caramel Macchiato & more. | 📍 Damak Mall, Baldangi Rd</p>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href === "#" || href === "") return;
+            const target = document.querySelector(href);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
